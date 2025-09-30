@@ -311,6 +311,15 @@
   background-color: #1e1e3f;
   color: white;
   margin-top: 1rem;
+  cursor: pointer;
+}
+.calculate-button:hover {
+  background-color: #2a2a5a;  
+  transform: translateY(-1px);
+}
+.calculate-button:active {
+  background-color: #141432;  
+  transform: translateY(1px);
 }
 
 .input-grid {
